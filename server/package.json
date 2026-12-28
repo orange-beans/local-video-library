@@ -1,0 +1,22 @@
+{
+  "name": "local-video-library-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "本地视频库服务端：扫描、缩略图、流式播放、标签、收藏、进度记忆",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.10.0",
+    "express": "^4.21.2",
+    "ffmpeg-static": "^5.2.0",
+    "ffprobe-static": "^3.1.0",
+    "playwright-core": "^1.64.0"
+  },
+  "allowScripts": {
+    "better-sqlite3@11.10.0": true,
+    "ffmpeg-static@5.3.0": true,
+    "ffprobe-static@3.1.0": true
+  }
+}

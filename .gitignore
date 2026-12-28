@@ -1,0 +1,33 @@
+# 依赖目录（首次安装.bat 会在 server 下重新安装）
+node_modules/
+
+# 运行时数据：视频库数据库、缩略图、转码缓存、下载目录（不随仓库分发）
+data/
+downloads/
+
+# 日志与系统文件
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 本地环境变量
+.env
+.env.*
+
+# 编辑器配置
+.vscode/
+.idea/
+*.swp
+
+# 临时文件
+*.tmp
+
+# 注意：以下内容需要随仓库提交（不要加入忽略）
+#   web/dist/             已构建的前端静态资源（服务端直接托管，clone 后无需再构建）
+#   server/bin/yt-dlp.exe 批量下载引擎（避免新环境首次自动下载失败）
+#   sample-videos/        首次启动自动添加的示例视频
